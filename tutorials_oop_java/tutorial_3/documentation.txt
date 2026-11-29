@@ -1,0 +1,18 @@
+
+1. Why are the variables declared as private?
+
+The variables are declared as private to protect
+the student information from being changed directly
+outside the Student class.
+
+2. What happens if the variables are declared public?
+
+If the variables are public, other classes can
+access and change their values directly without
+using setter methods.
+
+3. Why do we use getters and setters?
+
+Setters are used to assign values to private
+variables, while getters are used to retrieve
+their values safely.
